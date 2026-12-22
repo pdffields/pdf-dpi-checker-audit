@@ -1,0 +1,29 @@
+{
+  "name": "pdf-dpi-checker-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit PDF embedded image effective placed DPI via CTM affine transforms, aspect distortion, color spaces, and TrimBox/BleedBox preflight readiness.",
+  "type": "module",
+  "bin": {
+    "pdf-dpi-checker-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "dpi",
+    "preflight",
+    "print-production",
+    "cmyk",
+    "kdp",
+    "ctm",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-dpi-checker",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

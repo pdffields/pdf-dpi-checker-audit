@@ -1,0 +1,80 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /XObject /Subtype /Image /Width 1500 /Height 450 /ColorSpace /DeviceCMYK /BitsPerComponent 8 /Filter /DCTDecode /Length 4 >>
+stream
+ÿØÿÙ
+endstream
+endobj
+4 0 obj
+<< /Type /XObject /Subtype /Image /Width 230 /Height 138 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /FlateDecode /Length 4 >>
+stream
+1234
+endstream
+endobj
+5 0 obj
+<< /Type /XObject /Subtype /Image /Width 600 /Height 165 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /FlateDecode /Length 4 >>
+stream
+1234
+endstream
+endobj
+6 0 obj
+<< /Type /XObject /Subtype /Image /Width 900 /Height 600 /ColorSpace /DeviceGray /BitsPerComponent 8 /Filter /FlateDecode /Length 4 >>
+stream
+1234
+endstream
+endobj
+7 0 obj
+<< /Length 74 >>
+stream
+q 360 0 0 108 72 600 cm /ImHero Do Q
+q 180 0 0 108 72 420 cm /ImShot Do Q
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /TrimBox [9 9 603 783] /BleedBox [0 0 612 792] /Resources << /XObject << /ImHero 3 0 R /ImShot 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 77 >>
+stream
+q 144 0 0 108 72 580 cm /ImStretch Do Q
+q 216 0 0 144 72 360 cm /ImGray Do Q
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /TrimBox [9 9 603 783] /Resources << /XObject << /ImStretch 5 0 R /ImGray 6 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 38 >>
+stream
+q 0.1 0.1 0.1 rg 72 700 468 20 re f Q
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << >> /Contents 11 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000300 00000 n 
+0000000471 00000 n 
+0000000642 00000 n 
+0000000814 00000 n 
+0000000937 00000 n 
+0000001131 00000 n 
+0000001257 00000 n 
+0000001431 00000 n 
+0000001519 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+1625
+%%EOF
